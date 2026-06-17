@@ -344,7 +344,7 @@
     return `
       <main class="login-page">
         <section class="login-copy">
-          <h1>AssetTrack</h1>
+          <h1>AssetTrack by Mark Vigo</h1>
           <p>A frontend-only portfolio demo for asset custody, inventory status, action logging, and archive review. It runs in the browser today and keeps a clean mock API boundary for a future Supabase backend.</p>
         </section>
         <section class="login-card">
@@ -376,6 +376,7 @@
       <aside class="sidebar">
         <div class="brand">
           <strong>AssetTrack</strong>
+          <span>by Mark Vigo</span>
           <span>Custody and inventory demo</span>
         </div>
         <div class="demo-note">Live demo mode: seeded localStorage data, mock API methods, no backend calls.</div>

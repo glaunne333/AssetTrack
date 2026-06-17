@@ -1,4 +1,4 @@
-# AssetTrack Portfolio Demo
+# AssetTrack by Mark Vigo
 
 AssetTrack is a frontend-only portfolio demo for an internal asset custody and inventory workflow. It shows how laptops, monitors, phones, ID cards, and tools move through registration, assignment, return, repair, closure, audit logging, and archive review.
 
