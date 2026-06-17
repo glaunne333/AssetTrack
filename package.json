@@ -1,0 +1,10 @@
+{
+  "name": "assettrack-portfolio-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Frontend-only AssetTrack portfolio demo with mock asset lifecycle workflows.",
+  "scripts": {
+    "build": "node -e \"console.log('Static demo: no build step required.')\"",
+    "check": "node --check app.js"
+  }
+}
